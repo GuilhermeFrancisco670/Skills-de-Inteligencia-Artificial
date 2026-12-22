@@ -1,0 +1,7 @@
+{"version":"1.0.0","style_bible_ref":"style_bible.json@1.0.0","assets":[
+ {"key":"char_hero_walk","path":"assets/char/char_hero_walk_sheet.png","type":"spritesheet",
+  "grid":{"w":32,"h":32},"frames":6,"fps":8,"loop":true,"pivot":{"x":0.5,"y":1.0},
+  "display_size":{"w":32,"h":32},"collider":{"w":14,"h":28},
+  "qa":{"report":"qa/char_hero_walk.json","verdict":"pass","sha":"937078ae2790a4a9"},
+  "provenance":{"provider":"nano-banana-free","prompt_id":"P4","reference":"refs/keyart_master.png",
+                "seed":null,"license":"verificar termos do provedor","generated_at":"2026-12-18"}}]}

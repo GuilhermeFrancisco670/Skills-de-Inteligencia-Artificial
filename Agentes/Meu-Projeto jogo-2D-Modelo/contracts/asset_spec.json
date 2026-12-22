@@ -1,0 +1,5 @@
+{"id":"char_hero_walk","family":"char","type":"spritesheet","grid":{"w":32,"h":32},"frames":6,
+ "pivot":"bottom-center","pixel_scale":1,"safe_margin_px":1,"fps":8,"loop":true,
+ "acceptance":{"max_drift_px":1,"max_height_var_px":1,"border_clear":["left","right","top"],"palette_strict":true},
+ "provenance":{"provider":"nano-banana-free","prompt_id":"P4","reference":"refs/keyart_master.png",
+               "seed":null,"license":"verificar termos do provedor","generated_at":"2026-12-18"}}
